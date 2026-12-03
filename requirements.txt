@@ -1,6 +1,4 @@
 torch
 numpy
 mne
-scipy
-onnx
-onnxruntime
+

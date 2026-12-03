@@ -13,8 +13,5 @@
 
 
 
-## 📊 实验结果展示
-*(在这里插入你截图图片的链接，后面教你传)*
-
 ---
 *Created by Jiaxuan Xv | Shenzhen University of Advanced Technology*
